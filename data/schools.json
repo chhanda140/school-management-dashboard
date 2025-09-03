@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "name": "Greenwood High School",
+    "location": "Bangalore",
+    "students": 1200
+  },
+  {
+    "id": "2",
+    "name": "Sunrise Public School",
+    "location": "Hyderabad",
+    "students": 850
+  },
+  {
+    "id": "3",
+    "name": "St. Mary’s Convent",
+    "location": "Chennai",
+    "students": 950
+  },
+  {
+    "id": "4",
+    "name": "Delhi International School",
+    "location": "Delhi",
+    "students": 1500
+  }
+]
